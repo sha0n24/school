@@ -3,360 +3,399 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#064ab8">
-<title>Green Valley High School</title>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<title>Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <svg hidden>
 <symbol id="menu" viewBox="0 0 24 24">
-<path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </symbol>
 <symbol id="bell" viewBox="0 0 24 24">
-<path d="M12 2a7 7 0 0 0-7 7v5l-2 3v1h18v-1l-2-3V9a7 7 0 0 0-7-7zm-2.5 18a2.5 2.5 0 0 0 5 0z"/>
+<path d="M12 3a6 6 0 0 0-6 6v5l-2 3h16l-2-3V9a6 6 0 0 0-6-6zM10 20a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </symbol>
-<symbol id="bello" viewBox="0 0 24 24">
-<path d="M12 3a6 6 0 0 0-6 6v5l-2 3h16l-2-3V9a6 6 0 0 0-6-6zM10 20a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+<symbol id="bellf" viewBox="0 0 24 24">
+<path d="M12 2a7 7 0 0 0-7 7v5l-2 3v1h18v-1l-2-3V9a7 7 0 0 0-7-7zM9.500 20a2.500 2.500 0 0 0 5 0z"/>
 </symbol>
 <symbol id="down" viewBox="0 0 24 24">
-<path d="m5 9 7 7 7-7" fill="none" stroke="currentColor" stroke-width="3"/>
+<path d="m5 9 7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+<symbol id="right" viewBox="0 0 24 24">
+<path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+<symbol id="arrow" viewBox="0 0 24 24">
+<path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+<symbol id="cap" viewBox="0 0 24 24">
+<path d="M12 3 0 9l12 6 9-4.500V17h2V9zM5 13v5c3 4 11 4 14 0v-5l-7 3.500z"/>
 </symbol>
 <symbol id="users" viewBox="0 0 24 24">
-<circle cx="9" cy="7" r="4"/>
-<path d="M1 20c0-10 16-10 16 0zM16 4a3.5 3.5 0 1 1 0 7zM18 13c4 1 5 3 5 7h-4c0-3 0-5-1-7z"/>
+<circle cx="8" cy="7" r="4"/>
+<circle cx="17" cy="8" r="3.300"/>
+<path d="M0 20c0-10 16-10 16 0zM16 13c5-1 8 2 8 7h-6c0-3-.500-5-2-7z"/>
 </symbol>
 <symbol id="userp" viewBox="0 0 24 24">
-<circle cx="10" cy="7" r="4.5"/>
-<path d="M1 21c0-11 18-11 18 0zM18 8h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
+<circle cx="9" cy="7" r="4.500"/>
+<path d="M0 21c0-11 18-11 18 0zM18 7h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
 </symbol>
 <symbol id="cal" viewBox="0 0 24 24">
-<path d="M6 2h3v2h6V2h3v2h3v18H3V4h3zM5 10v10h14V10zm2 2h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2zm-8 4h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2z" fill-rule="evenodd"/>
+<path d="M6 1h2v3h8V1h2v3h3v19H3V4h3zM5 9v12h14V9zm2 3h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2zm-8 4h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2z" fill-rule="evenodd"/>
 </symbol>
 <symbol id="calc" viewBox="0 0 24 24">
-<path d="M6 2h3v2h6V2h3v2h3v18H3V4h3zM5 9v11h14V9zm3 6 1.5-1.5L11 15l4-4 1.5 1.5L11 18z" fill-rule="evenodd"/>
+<path d="M6 1h2v3h8V1h2v3h3v19H3V4h3zM5 9v12h14V9zm2 6 1.500-1.500L11 16l4.500-4.500L17 13l-6 6z" fill-rule="evenodd"/>
 </symbol>
-<symbol id="check" viewBox="0 0 24 24">
-<circle cx="12" cy="12" r="11"/>
-<path d="m7 12 3.5 3.5L17 9" fill="none" stroke="#7a2fd0" stroke-width="3"/>
+<symbol id="ok" viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="12"/>
+<path d="m6 12 4 4 8-8" fill="none" stroke="#7b3ff0" stroke-width="3.200"/>
 </symbol>
-<symbol id="chart" viewBox="0 0 24 24">
-<path d="M3 21v-8h4v8zm7 0V10h4v11zm7 0V6h4v15zM2 22h20v1H2zM3 9l6-6 4 3 6-5 1 2-7 6-4-3-5 5z"/>
+<symbol id="no" viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="12"/>
+<path d="m8 8 8 8m0-8-8 8" stroke="#f22c48" stroke-width="3.200"/>
 </symbol>
 <symbol id="bars" viewBox="0 0 24 24">
-<path d="M3 22v-9h4v9zm7 0V3h4v19zm7 0V9h4v13z"/>
+<path d="M2 22v-8h5v8zm8 0V9h5v13zm8 0V2h5v20z"/>
+</symbol>
+<symbol id="card" viewBox="0 0 24 24">
+<path d="M2 4h20v16H2zm2 2v2h16V6zm0 5v7h16v-7zm2 3h6v2H6z" fill-rule="evenodd"/>
+</symbol>
+<symbol id="bolt" viewBox="0 0 24 24">
+<path d="M14 1 4 14h7l-2 9 11-14h-7z"/>
+</symbol>
+<symbol id="book" viewBox="0 0 24 24">
+<path d="M3 4q5-2 8 1v15q-3-2-8-1zm18 0q-5-2-8 1v15q3-2 8-1z"/>
+</symbol>
+<symbol id="trash" viewBox="0 0 24 24">
+<path d="M8 2h8v2h5v3H3V4h5zM5 9h14l-1 13H6zm4 3v7h2v-7zm4 0v7h2v-7z" fill-rule="evenodd"/>
+</symbol>
+<symbol id="sync" viewBox="0 0 24 24">
+<path d="M20 9a8 8 0 0 0-15-1m0-5v5h5M4 15a8 8 0 0 0 15 1m0 5v-5h-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </symbol>
 <symbol id="rocket" viewBox="0 0 24 24">
 <path d="M22 2c-8 0-11 5-13 8H4l-2 5h5l3 3v4l5-2v-5c3-2 7-5 7-13zm-6 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM2 22l2-5 3 3z"/>
 </symbol>
 <symbol id="file" viewBox="0 0 24 24">
 <path d="M4 1h11l5 5v17H4z"/>
-<path d="M8 11h8M8 15h8M8 19h5" stroke="#fff" stroke-width="1.8"/>
+<path d="M8 11h8M8 15h8M8 19h5" stroke="#fff" stroke-width="1.800"/>
 </symbol>
-<symbol id="bolt" viewBox="0 0 24 24">
-<path d="M14 1 4 14h7l-2 9 11-14h-7z"/>
-</symbol>
-<symbol id="horn" viewBox="0 0 24 24">
-<path d="M3 9h5l11-6v17L8 14H3zm4 6h4l2 7h-4z"/>
-</symbol>
-<symbol id="clock" viewBox="0 0 24 24">
-<circle cx="12" cy="12" r="11"/>
-<path d="M12 6v6l4 3" fill="none" stroke="#fff" stroke-width="2.5"/>
+<symbol id="cash" viewBox="0 0 24 24">
+<path d="M1 5h22v14H1zm3 3v8h16V8zm8 1a3 3 0 1 1 0 6 3 3 0 0 1 0-6z" fill-rule="evenodd"/>
 </symbol>
 <symbol id="home" viewBox="0 0 24 24">
 <path d="M12 2 1 12h3v10h6v-7h4v7h6V12h3z"/>
 </symbol>
 <symbol id="gear" viewBox="0 0 24 24">
 <circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="5"/>
-<circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="4 3.46"/>
-</symbol>
-<symbol id="arrow" viewBox="0 0 24 24">
-<path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<circle cx="12" cy="12" r="9.500" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="4 3.460"/>
 </symbol>
 </svg>
 <div class="app">
 <header class="top">
-  <div class="bar">
-    <button type="button" class="ib" aria-label="Menu">
-<svg class="i " aria-hidden="true">
+<button type="button" class="square">
+<svg class="i ">
 <use href="#menu"/>
 </svg>
 </button>
-    <img class="logo" src="assets/logo.png" alt="School crest">
-    <div class="brand">
-<h1>Green Valley<br>High School</h1>
-<p>Learn • Grow • Excel</p>
+<div class="title">
+<h1>Dashboard</h1>
+<p>Welcome back,<br>Principal!</p>
 </div>
-    <button type="button" class="ib bell" aria-label="Notifications, 3 new">
-<svg class="i " aria-hidden="true">
-<use href="#bello"/>
+<button type="button" class="square">
+<svg class="i ">
+<use href="#bell"/>
 </svg>
-<sup>3</sup>
+<sup>2</sup>
 </button>
-    <button type="button" class="profile" aria-label="Profile">
-<img src="assets/avatar.png" alt="">
-<svg class="i " aria-hidden="true">
+<button type="button" class="profile">
+<b>P</b>
+<svg class="i ">
 <use href="#down"/>
 </svg>
 </button>
-  </div>
 </header>
 <main>
-  <section class="welcome">
-<p>Welcome back,</p>
-<h2>Principal!</h2>
-<p class="sub">Here’s what’s happening today.</p>
-<img src="assets/school.png" alt="">
-</section>
-  <section class="stats">
-<button type="button" class="stat blue">
-<span class="circle">
-<svg class="i " aria-hidden="true">
+<section class="stats">
+<button type="button" class="stat s1">
+<svg class="i main">
+<use href="#cap"/>
+</svg>
+<span>
+<b>245</b>Total<br>Students</span>
+<svg class="i ghost">
 <use href="#users"/>
 </svg>
-</span>
-<span class="txt">
-<b>1,248</b>
-<small>Total Students</small>
-</span>
-<em>↑ 2%</em>
 </button>
-<button type="button" class="stat green">
-<span class="circle">
-<svg class="i " aria-hidden="true">
-<use href="#userp"/>
+<button type="button" class="stat s2">
+<svg class="i main">
+<use href="#users"/>
 </svg>
-</span>
-<span class="txt">
-<b>86</b>
-<small>Total Teachers</small>
-</span>
-<em>↑ 1%</em>
+<span>
+<b>12</b>Total<br>Teachers</span>
+<svg class="i ghost">
+<use href="#users"/>
+</svg>
 </button>
-<button type="button" class="stat orange">
-<span class="circle">
-<svg class="i " aria-hidden="true">
+<button type="button" class="stat s3">
+<svg class="i main">
 <use href="#cal"/>
 </svg>
-</span>
-<span class="txt">
-<b>42</b>
-<small>Classes &amp; Sections</small>
-</span>
-<em>↑ 0%</em>
+<span>
+<b>18</b>Classes &amp;<br>Sections</span>
 </button>
-<button type="button" class="stat purple">
-<span class="circle">
-<svg class="i " aria-hidden="true">
-<use href="#check"/>
+<button type="button" class="stat s4">
+<svg class="i main">
+<use href="#ok"/>
 </svg>
-</span>
-<span class="txt">
-<b>1,180</b>
-<small>Present Today</small>
-</span>
-<em>94.6%</em>
+<span>
+<b>210</b>Present<br>Today</span>
+<em>94%</em>
+</button>
+<button type="button" class="stat s5">
+<svg class="i main">
+<use href="#no"/>
+</svg>
+<span>
+<b>14</b>Absent<br>Today</span>
+<em>6%</em>
 </button>
 </section>
-  <section class="card">
+<section class="card attend">
 <header class="head">
-<svg class="i " aria-hidden="true">
-<use href="#chart"/>
+<svg class="i ">
+<use href="#bars"/>
 </svg>
-<h2>Attendance Overview</h2>
-<button type="button" class="select">This Week <svg class="i " aria-hidden="true">
+<h2>Attendance overview</h2>
+<button type="button" class="select">
+<svg class="i ">
+<use href="#cal"/>
+</svg>Dec 22 – Dec 28, 2026<svg class="i ">
 <use href="#down"/>
 </svg>
 </button>
 </header>
-    <p class="legend">
+<p class="legend">
 <span>Present</span>
 <span>Absent</span>
 </p>
-<svg class="chart" viewBox="44 815 764 244" role="img" aria-label="Present and absent students, December 8 to 14">
-<g stroke="#dce6fa" fill="none">
-<path d="M125 832H793"/>
-<path d="M125 874H793"/>
-<path d="M125 916H793"/>
-<path d="M125 958H793"/>
-<path d="M160 832V1000"/>
-<path d="M265 832V1000"/>
-<path d="M372 832V1000"/>
-<path d="M484 832V1000"/>
-<path d="M596 832V1000"/>
-<path d="M662 832V1000"/>
-<path d="M759 832V1000"/>
+<svg class="chart" viewBox="40 560 790 240">
+<g stroke="#e3ebfb">
+<path d="M100 748H818"/>
+<path d="M100 713H818"/>
+<path d="M100 678H818"/>
+<path d="M100 642H818"/>
+<path d="M100 607H818"/>
+<path d="M100 572H818"/>
 </g>
-<path d="M125 832V1000H793" stroke="#9fb1d8" fill="none"/>
-<g class="y">
-<text x="108" y="836">1,000</text>
-<text x="108" y="878">750</text>
-<text x="108" y="920">500</text>
-<text x="108" y="962">250</text>
-<text x="108" y="1004">0</text>
-</g>
-<g class="x">
-<text x="160" y="1031">Mon</text>
-<text class="date" x="160" y="1051">Dec 08</text>
-<text x="265" y="1031">Tue</text>
-<text class="date" x="265" y="1051">Dec 09</text>
-<text x="372" y="1031">Wed</text>
-<text class="date" x="372" y="1051">Dec 10</text>
-<text x="473" y="1031">Thu</text>
-<text class="date" x="473" y="1051">Dec 11</text>
-<text x="567" y="1031">Fri</text>
-<text class="date" x="567" y="1051">Dec 12</text>
-<text x="662" y="1031">Sat</text>
-<text class="date" x="662" y="1051">Dec 13</text>
-<text x="759" y="1031">Sun</text>
-<text class="date" x="759" y="1051">Dec 14</text>
-</g>
-<g fill="#0d5bea">
-<polyline points="160,869 265,854 372,868 484,857 596,849 759,855" fill="none" stroke="#0d5bea" stroke-width="2.5"/>
-<circle cx="160" cy="869" r="6"/>
-<circle cx="265" cy="854" r="6"/>
-<circle cx="372" cy="868" r="6"/>
-<circle cx="484" cy="857" r="6"/>
-<circle cx="596" cy="849" r="6"/>
-<circle cx="759" cy="855" r="6"/>
-</g>
-<g fill="#ff930f">
-<polyline points="160,979 265,982 372,972 484,976 596,973 759,978" fill="none" stroke="#ff930f" stroke-width="2.5"/>
-<circle cx="160" cy="979" r="6"/>
-<circle cx="265" cy="982" r="6"/>
-<circle cx="372" cy="972" r="6"/>
-<circle cx="484" cy="976" r="6"/>
-<circle cx="596" cy="973" r="6"/>
-<circle cx="759" cy="978" r="6"/>
-</g>
+<path d="M100 570V748H818" stroke="#b9c8ea" fill="none"/>
+<text class="y" x="82" y="754">0</text>
+<text class="y" x="82" y="719">50</text>
+<text class="y" x="82" y="684">100</text>
+<text class="y" x="82" y="648">150</text>
+<text class="y" x="82" y="613">200</text>
+<text class="y" x="82" y="578">250</text>
+<rect x="116" y="593" width="33" height="155" rx="3" fill="#2177fb"/>
+<text class="v" x="133" y="585">220</text>
+<rect x="155" y="727" width="33" height="21" rx="3" fill="#ffa514"/>
+<text class="v" x="172" y="719">30</text>
+<text x="153" y="774">Dec 22</text>
+<text x="153" y="793">Tue</text>
+<rect x="218" y="590" width="33" height="158" rx="3" fill="#2177fb"/>
+<text class="v" x="235" y="582">225</text>
+<rect x="257" y="730" width="33" height="18" rx="3" fill="#ffa514"/>
+<text class="v" x="274" y="722">25</text>
+<text x="255" y="774">Dec 23</text>
+<text x="255" y="793">Wed</text>
+<rect x="320" y="595" width="33" height="153" rx="3" fill="#2177fb"/>
+<text class="v" x="337" y="587">218</text>
+<rect x="359" y="725" width="33" height="23" rx="3" fill="#ffa514"/>
+<text class="v" x="376" y="717">32</text>
+<text x="357" y="774">Dec 24</text>
+<text x="357" y="793">Thu</text>
+<rect x="422" y="586" width="33" height="162" rx="3" fill="#2177fb"/>
+<text class="v" x="439" y="578">230</text>
+<rect x="461" y="734" width="33" height="14" rx="3" fill="#ffa514"/>
+<text class="v" x="478" y="726">20</text>
+<text x="459" y="774">Dec 25</text>
+<text x="459" y="793">Fri</text>
+<rect x="524" y="589" width="33" height="159" rx="3" fill="#2177fb"/>
+<text class="v" x="541" y="581">226</text>
+<rect x="563" y="731" width="33" height="17" rx="3" fill="#ffa514"/>
+<text class="v" x="580" y="723">24</text>
+<text x="561" y="774">Dec 26</text>
+<text x="561" y="793">Sat</text>
+<rect x="626" y="590" width="33" height="158" rx="3" fill="#2177fb"/>
+<text class="v" x="643" y="582">224</text>
+<rect x="665" y="730" width="33" height="18" rx="3" fill="#ffa514"/>
+<text class="v" x="682" y="722">26</text>
+<text x="663" y="774">Dec 27</text>
+<text x="663" y="793">Sun</text>
+<rect x="728" y="600" width="33" height="148" rx="3" fill="#2177fb"/>
+<text class="v" x="745" y="592">210</text>
+<rect x="767" y="738" width="33" height="10" rx="3" fill="#ffa514"/>
+<text class="v" x="784" y="730">14</text>
+<text x="765" y="774">Dec 28</text>
+<text x="765" y="793">Mon</text>
 </svg>
 </section>
-  <section class="card">
+<section class="card exams">
 <header class="head">
-<svg class="i " aria-hidden="true">
+<svg class="i ">
 <use href="#cal"/>
 </svg>
-<h2>Upcoming Exams</h2>
-<button type="button" class="link">View All <svg class="i " aria-hidden="true">
+<h2>Upcoming exams</h2>
+<button type="button" class="link">View all <svg class="i ">
 <use href="#arrow"/>
 </svg>
 </button>
 </header>
-    <button type="button" class="exam">
-<span class="day">DEC<b>20</b>
+<button type="button" class="exam">
+<span class="day">
+<em>DEC</em>
+<b>30</b>
 </span>
 <span class="info">
-<strong>English Final Exam</strong>Class: 6–10</span>
-<span class="left">
-<svg class="i " aria-hidden="true">
-<use href="#clock"/>
-</svg>6 Days Left</span>
+<strong>Mathematics Exam</strong>Wed, Dec 30, 2026 • 10:00 AM – 12:00 PM</span>
+<svg class="paper" viewBox="0 0 96 76">
+<rect x="4" y="4" width="62" height="68" rx="7" fill="#fff" stroke="#8fb0f5" stroke-width="3"/>
+<path d="M14 18l4 4 7-8M32 18h22M14 35h38M14 46h30M14 57h24" fill="none" stroke="#2f6fe8" stroke-width="3"/>
+<circle cx="70" cy="53" r="21" fill="#1668f5"/>
+<path d="M70 41v13h11" fill="none" stroke="#fff" stroke-width="4"/>
+</svg>
 </button>
 </section>
-  <section class="card">
+<div class="pair">
+<section class="card fee">
 <header class="head">
-<svg class="i " aria-hidden="true">
-<use href="#rocket"/>
+<svg class="i ">
+<use href="#card"/>
 </svg>
-<h2>Quick Actions</h2>
+<h2>Fee collection summary</h2>
+<button type="button" class="link">View all <svg class="i ">
+<use href="#arrow"/>
+</svg>
+</button>
 </header>
-<div class="actions">
-<button type="button" class="action blue">
-<svg class="i " aria-hidden="true">
-<use href="#userp"/>
-</svg>
-<span>Add<br>Student</span>
-</button>
-<button type="button" class="action green">
-<svg class="i " aria-hidden="true">
-<use href="#userp"/>
-</svg>
-<span>Add<br>Teacher</span>
-</button>
-<button type="button" class="action orange">
-<svg class="i " aria-hidden="true">
-<use href="#calc"/>
-</svg>
-<span>Take<br>Attendance</span>
-</button>
-<button type="button" class="action purple">
-<svg class="i " aria-hidden="true">
-<use href="#file"/>
-</svg>
-<span>Create<br>Exam</span>
-</button>
+<div class="ring">
+<b>78%</b>
 </div>
+<p class="key">
+<span>Collected <b>৳ 78,000</b>
+</span>
+<span>Pending <b>৳ 22,000</b>
+</span>
+</p>
+<p class="total">Total: ৳ 1,00,000</p>
 </section>
-  <section class="card">
+<section class="card recent">
 <header class="head">
-<svg class="i " aria-hidden="true">
+<svg class="i ">
 <use href="#bolt"/>
 </svg>
-<h2>Recent Activities</h2>
-<button type="button" class="link">View All <svg class="i " aria-hidden="true">
+<h2>Recent activities</h2>
+<button type="button" class="link">View all <svg class="i ">
 <use href="#arrow"/>
 </svg>
 </button>
 </header>
 <ul>
 <li>
-<button type="button">
-<i class="green">
-<svg class="i " aria-hidden="true">
-<use href="#userp"/>
+<button type="button" class="row">
+<i>
+<svg class="i ">
+<use href="#book"/>
 </svg>
 </i>
-<span>New student admitted: Rahim Ahmed</span>
-<time>2 hours ago</time>
+<span>Subject removed from<br>class: Bangla / section A<small>Dec 24, 2026</small>
+</span>
+<svg class="i go">
+<use href="#right"/>
+</svg>
 </button>
 </li>
 <li>
-<button type="button">
-<i class="blue">
-<svg class="i " aria-hidden="true">
-<use href="#file"/>
+<button type="button" class="row">
+<i>
+<svg class="i ">
+<use href="#trash"/>
 </svg>
 </i>
-<span>Exam schedule updated: Science Exam</span>
-<time>3 hours ago</time>
+<span>Teacher deleted:<br>Sabina<small>Dec 27, 2026</small>
+</span>
+<svg class="i go">
+<use href="#right"/>
+</svg>
 </button>
 </li>
 <li>
-<button type="button">
-<i class="purple">
-<svg class="i " aria-hidden="true">
-<use href="#horn"/>
+<button type="button" class="row">
+<i>
+<svg class="i ">
+<use href="#sync"/>
 </svg>
 </i>
-<span>Notice published: Winter Vacation</span>
-<time>5 hours ago</time>
+<span>Section updated: A<small>Dec 26, 2026</small>
+</span>
+<svg class="i go">
+<use href="#right"/>
+</svg>
 </button>
 </li>
 </ul>
 </section>
+</div>
+<section class="card quick">
+<header class="head">
+<svg class="i ">
+<use href="#rocket"/>
+</svg>
+<h2>Quick actions</h2>
+</header>
+<div class="actions">
+<button type="button" class="action a1">
+<svg class="i ">
+<use href="#userp"/>
+</svg>Add Student</button>
+<button type="button" class="action a2">
+<svg class="i ">
+<use href="#users"/>
+</svg>Add Teacher</button>
+<button type="button" class="action a3">
+<svg class="i ">
+<use href="#calc"/>
+</svg>Take Attendance</button>
+<button type="button" class="action a4">
+<svg class="i ">
+<use href="#file"/>
+</svg>Create Exam</button>
+<button type="button" class="action a5">
+<svg class="i ">
+<use href="#cash"/>
+</svg>Collect Fee</button>
+</div>
+</section>
 </main>
 <nav>
 <button type="button" class="on">
-<svg class="i " aria-hidden="true">
+<svg class="i ">
 <use href="#home"/>
 </svg>
 <span>Home</span>
 </button>
 <button type="button" class="">
-<svg class="i " aria-hidden="true">
+<svg class="i ">
 <use href="#bars"/>
 </svg>
 <span>Reports</span>
 </button>
 <button type="button" class="">
-<svg class="i " aria-hidden="true">
-<use href="#bell"/>
+<svg class="i ">
+<use href="#bellf"/>
 </svg>
-<sup>3</sup>
-<span>Notifications</span>
+<sup>2</sup>
+<span>Notices</span>
 </button>
 <button type="button" class="">
-<svg class="i " aria-hidden="true">
+<svg class="i ">
 <use href="#gear"/>
 </svg>
 <span>Settings</span>
